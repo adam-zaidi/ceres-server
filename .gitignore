@@ -1,0 +1,38 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+
+# --- Environment ---
+.env
+*.env
+venv/
+env/
+ENV/
+
+# --- Flask ---
+instance/
+*.db
+*.sqlite3
+
+# --- Ceres Uploads ---
+uploads/
+*.jpg
+*.jpeg
+*.png
+
+# --- Logs ---
+*.log
+logs/
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.code-workspace
+
+# --- Git ---
+*.orig
